@@ -129,9 +129,10 @@ h1 em, h2 em { font-family: Georgia, serif; font-weight: 400; }
   z-index: 3;
   left: 18px;
   bottom: 65px;
-  display: grid;
-  gap: 5px;
-  padding: 12px 15px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 11px 15px;
   border: 1px solid var(--ink);
   background: var(--lime);
   box-shadow: 5px 5px 0 var(--ink);
@@ -141,6 +142,7 @@ h1 em, h2 em { font-family: Georgia, serif; font-weight: 400; }
   text-transform: uppercase;
   letter-spacing: 0.08em;
 }
+.portrait-label span + span { padding-left: 12px; border-left: 1px solid rgba(23,35,38,0.35); }
 
 .intro-strip { height: 76px; display: flex; align-items: center; border-block: 1px solid var(--ink); background: var(--lime); }
 .intro-strip-inner { display: flex; align-items: center; justify-content: space-between; }
